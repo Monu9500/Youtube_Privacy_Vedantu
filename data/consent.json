@@ -1,0 +1,16 @@
+[
+  {
+    "id": "watch-history",
+    "title": "Watch history",
+    "description": "Save the videos you watch to improve recommendations.",
+    "status": "enabled",
+    "category": "History"
+  },
+  {
+    "id": "search-history",
+    "title": "Search history",
+    "description": "Remember your searches for faster results.",
+    "status": "enabled",
+    "category": "History"
+  }
+]
